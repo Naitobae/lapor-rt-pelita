@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - LAPOR RT Pelita</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <div class="brand">
+                <img src="logo kelurahan.png" alt="Logo Kelurahan">
+                <div>
+                    <h2>LAPOR RT</h2>
+                    <span>KELURAHAN PELITA</span>
+                </div>
+            </div>
+
+            <div class="sidebar-menu" id="sidebarMenu"></div>
+
+            <button class="logout-button" id="logoutButton">
+                <span>↪</span> Keluar
+            </button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1 id="pageTitle">Dashboard</h1>
+                    <p>Sistem Informasi Laporan RT Kelurahan Pelita</p>
+                </div>
+
+                <div class="user-info">
+                    <div class="user-avatar">U</div>
+                    <div>
+                        <strong id="userName">Pengguna</strong>
+                        <span id="userRole">Pengguna</span>
+                    </div>
+                </div>
+            </header>
+
+            <section class="welcome-section">
+                <div>
+                    <span class="welcome-label">SELAMAT DATANG</span>
+                    <h2 id="welcomeTitle">Dashboard LAPOR RT</h2>
+                    <p id="welcomeDescription">
+                        Selamat datang di Sistem Informasi Laporan RT.
+                    </p>
+                </div>
+                <div class="welcome-icon">🏛️</div>
+            </section>
+
+            <section class="stats-grid" id="statsGrid"></section>
+
+            <section class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <h2 id="sectionTitle">Informasi</h2>
+                        <p id="sectionDescription">Ringkasan informasi sistem.</p>
+                    </div>
+                </div>
+
+                <div id="dashboardContent"></div>
+            </section>
+
+            <footer>
+                © 2026 Kelurahan Pelita · Kecamatan Samarinda Ilir
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
